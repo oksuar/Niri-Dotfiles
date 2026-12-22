@@ -1,0 +1,39 @@
+prefer-no-csd
+screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+
+environment {
+    GSK_RENDERER "gl"
+    LIBVA_DRIVER_NAME "i965"
+    RUSTICL_ENABLE "crocus"
+    MOZ_ENABLE_WAYLAND "1"
+    ELECTRON_OZONE_PLATFORM_HINT "auto"
+    QT_QPA_PLATFORM "wayland"
+    QT_QPA_PLATFORMTHEME "qt6ct"
+    QT_WAYLAND_DISABLE_WINDOWDECORATION "1"
+    XDG_CURRENT_DESKTOP "niri"
+    XDG_SESSION_TYPE "wayland"
+}
+
+cursor {
+    xcursor-theme "WinSur-white-cursors"
+    xcursor-size 24
+    hide-after-inactive-ms 500
+}
+
+blur {
+    passes 5        // Balanced Windows 11 Acrylic-style diffusion
+    offset 5.0      // Moderate-wide blur radius
+    noise 0.012     // Very subtle Acrylic grain texture
+    saturation 1.05 // Near-neutral saturation with slight warmth
+}
+
+debug {
+    // Allows notification actions and window activation from Noctalia.
+    honor-xdg-activation-with-invalid-serial
+    disable-cursor-plane
+    restrict-primary-scanout-to-matching-format
+}
+
+hotkey-overlay {
+    skip-at-startup
+}

@@ -1,0 +1,19 @@
+include "./cfg/animation.kdl"
+
+gestures {
+    hot-corners {
+        top-left
+    }
+}
+
+include "./cfg/autostart.kdl"
+include "./cfg/keybinds.kdl"
+include "./cfg/input.kdl"
+include "./cfg/display.kdl"
+include "./cfg/layout.kdl"
+include "./cfg/rules.kdl"
+include "./cfg/misc.kdl"
+
+
+// OmniClicker-managed global hotkeys
+include "/home/arnav/.config/omniclicker/omniclicker-hotkeys.kdl"

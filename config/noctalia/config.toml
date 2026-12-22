@@ -1,0 +1,36 @@
+[shell]
+polkit_agent = true
+
+[bar.default]
+background_opacity = 0.8
+concave_edge_corners = false
+margin_ends = 0
+radius = 0
+reserve_space = true
+smart_auto_hide = false
+start = [ "launcher", "workspaces" ]
+end = [ "tray", "bluetooth", "network", "volume", "notifications", "session" ]
+
+[widget.clock]
+anchor = true
+font_family = "Inter"
+font_weight = 600
+show_glyph = false
+
+[widget.launcher]
+capsule = false
+scale = 1.2
+show_glyph = true
+
+[widget.tray]
+drawer = true
+glyph_position = "after"
+hide_passive = false
+peek = true
+
+[widget.workspaces]
+active_pill_size = 2.25
+change_color_on_hover = true
+pill_scale = 0.7
+separator = "  "
+style = "minimal"

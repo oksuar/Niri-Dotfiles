@@ -1,0 +1,60 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Ghost Mono",
+  "author": "ArnavRoy",
+  "themes": [
+    {
+      "name": "Ghost Mono Transparent",
+      "appearance": "dark",
+      "style": {
+        "background.appearance": "transparent",
+        "background": "#00000000",
+        "editor.background": "#00000000",
+        "editor.gutter.background": "#00000000",
+        "editor.subheader.background": "#00000000",
+        "editor.active_line.background": "#ffffff0d",
+        "editor.line_number": "#ffffff55",
+        "editor.active_line_number": "#f8f8ff",
+        "terminal.background": "#00000000",
+        "terminal.foreground": "#f8f8ff",
+        "tab_bar.background": "#00000000",
+        "tab.inactive_background": "#00000000",
+        "tab.active_background": "#ffffff12",
+        "toolbar.background": "#00000000",
+        "status_bar.background": "#00000000",
+        "title_bar.background": "#00000000",
+        "panel.background": "#00000000",
+        "elevated_surface.background": "#0a0a0acc",
+        "surface.background": "#00000000",
+        "border": "#ffffff1a",
+        "border.variant": "#ffffff10",
+        "text": "#f8f8ff",
+        "text.muted": "#ffffff88",
+        "text.accent": "#ffffff",
+        "icon": "#f8f8ff",
+        "icon.muted": "#ffffff77",
+        "ghost_element.hover": "#ffffff12",
+        "ghost_element.active": "#ffffff1f",
+        "ghost_element.selected": "#ffffff1a",
+        "players": [
+          {
+            "cursor": "#ffffff",
+            "background": "#ffffff",
+            "selection": "#ffffff28"
+          }
+        ],
+        "syntax": {
+          "comment": { "color": "#ffffff55", "font_style": "italic" },
+          "keyword": { "color": "#ffffff", "font_weight": 700 },
+          "string": { "color": "#d1d5db" },
+          "function": { "color": "#f8f8ff" },
+          "variable": { "color": "#f8f8ff" },
+          "type": { "color": "#e5e7eb" },
+          "number": { "color": "#ffffff" },
+          "operator": { "color": "#ffffffaa" },
+          "punctuation": { "color": "#ffffff88" }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "when_closing_with_no_tabs": "close_window",
+  "on_last_window_closed": "quit_app",
+  "on_new_window": "empty_tab",
+  "window_decorations": "server",
+  "use_system_window_tabs": false,
+  "theme": "Noctalia Dark Transparent",
+  "icon_theme": "Colored Zed Icons Theme Dark",
+  "base_keymap": "VSCode",
+  "ui_font_family": "Inter",
+  "ui_font_size": 14,
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "buffer_font_size": 14.0,
+  "buffer_line_height": "comfortable",
+  "buffer_font_features": {
+    "calt": true
+  },
+  "agent_ui_font_family": "Inter",
+  "agent_ui_font_size": 14,
+  "agent_buffer_font_family": "JetBrainsMono Nerd Font",
+  "agent_buffer_font_size": 14.0,
+  "cursor_animation": {
+    "enabled": true
+  },
+  "current_line_highlight": "none",
+  "active_pane_modifiers": {
+    "inactive_opacity": 0.78
+  },
+  "vertical_scroll_margin": 8,
+  "show_whitespaces": "selection",
+  "indent_guides": {
+    "enabled": true,
+    "coloring": "indent_aware"
+  },
+  "autosave": "on_focus_change",
+  "format_on_save": "on",
+  "show_wrap_guides": false,
+  "soft_wrap": "none",
+  "colorize_brackets": true,
+  "inlay_hints": {
+    "enabled": false
+  },
+  "git": {
+    "git_gutter": "tracked_files",
+    "inline_blame": {
+      "enabled": false
+    }
+  },
+  "title_bar": {
+    "show": "never",
+    "show_branch_status_icon": false,
+    "show_menus": false,
+    "show_sign_in": false,
+    "show_onboarding_banner": false,
+    "show_project_items": false,
+    "show_worktree_name": false,
+    "show_branch_name": false,
+    "show_user_picture": false,
+    "show_user_menu": false
+  },
+  "tab_bar": {
+    "show": true,
+    "show_tab_bar_buttons": false,
+    "show_nav_history_buttons": false
+  },
+  "tabs": {
+    "file_icons": true,
+    "git_status": true,
+    "show_close_button": "hover",
+    "show_diagnostics": "errors",
+    "close_position": "right",
+    "activate_on_close": "history"
+  },
+  "toolbar": {
+    "breadcrumbs": false,
+    "quick_actions": false,
+    "selections_menu": false,
+    "agent_review": false,
+    "code_actions": false
+  },
+  "minimap": {
+    "show": "never"
+  },
+  "scrollbar": {
+    "show": "never",
+    "git_diff": false,
+    "search_results": true,
+    "selected_text": false
+  },
+  "gutter": {
+    "line_numbers": true,
+    "min_line_number_digits": 1,
+    "folds": false,
+    "runnables": false,
+    "breakpoints": false
+  },
+  "status_bar": {
+    "experimental.show": false,
+    "active_language_button": false,
+    "cursor_position_button": false,
+    "line_endings_button": false,
+    "pending_keystrokes_indicator": false
+  },
+  "project_panel": {
+    "button": false,
+    "auto_reveal_entries": true,
+    "indent_size": 16,
+    "entry_spacing": "comfortable",
+    "indent_guides": {
+      "show": "never"
+    },
+    "scrollbar": {
+      "show": "never"
+    }
+  },
+  "outline_panel": {
+    "button": false
+  },
+  "collaboration_panel": {
+    "button": false
+  },
+  "git_panel": {
+    "button": false
+  },
+  "agent": {
+    "enabled": false,
+    "button": false
+  },
+  "edit_predictions": {
+    "mode": "subtle",
+    "button": false
+  },
+  "debugger": {
+    "button": false
+  },
+  "search": {
+    "button": false
+  },
+  "diagnostics": {
+    "button": false
+  },
+  "terminal": {
+    "button": false,
+    "font_family": "JetBrainsMono Nerd Font",
+    "line_height": "comfortable",
+    "cursor_shape": "bar"
+  },
+  "experimental.theme_overrides": {
+    "background.appearance": "transparent",
+    "background": "#00000033",
+    "surface.background": "#00000000",
+    "elevated_surface.background": "#0a0a0cd9",
+    "panel.background": "#00000000",
+    "panel.overlay_background": "#0a0a0cd9",
+    "panel.overlay_hover": "#ffffff14",
+    "editor.background": "#00000000",
+    "editor.gutter.background": "#00000000",
+    "editor.subheader.background": "#00000000",
+    "editor.active_line.background": "#ffffff08",
+    "editor.highlighted_line.background": "#ffffff0c",
+    "terminal.background": "#00000000",
+    "tab_bar.background": "#00000000",
+    "tab.inactive_background": "#00000000",
+    "tab.active_background": "#00000000",
+    "toolbar.background": "#00000000",
+    "title_bar.background": "#00000000",
+    "title_bar.inactive_background": "#00000000",
+    "status_bar.background": "#00000000",
+    "element.background": "#ffffff0d",
+    "element.hover": "#ffffff16",
+    "element.active": "#ffffff20",
+    "element.selected": "#ffffff1a",
+    "ghost_element.background": "#00000000",
+    "ghost_element.hover": "#ffffff10",
+    "ghost_element.active": "#ffffff1a",
+    "ghost_element.selected": "#ffffff16",
+    "border": "#00000000",
+    "border.variant": "#00000000",
+    "border.focused": "#00000000",
+    "border.selected": "#00000000",
+    "border.transparent": "#00000000",
+    "panel.focused_border": "#00000000",
+    "pane.focused_border": "#00000000",
+    "scrollbar.track.background": "#00000000",
+    "scrollbar.track.border": "#00000000",
+    "scrollbar.thumb.background": "#ffffff22",
+    "scrollbar.thumb.hover_background": "#ffffff44",
+    "scrollbar.thumb.border": "#00000000"
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  }
+}

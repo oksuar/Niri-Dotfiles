@@ -1,0 +1,183 @@
+@import 'colors.css';
+@import url("noctalia.css");
+
+/* Override Noctalia opaque background colors with transparent */
+@define-color window_bg_color rgba(0, 0, 0, 0);
+@define-color view_bg_color rgba(0, 0, 0, 0);
+@define-color headerbar_bg_color rgba(0, 0, 0, 0);
+@define-color headerbar_backdrop_color rgba(0, 0, 0, 0);
+@define-color sidebar_bg_color rgba(0, 0, 0, 0);
+@define-color sidebar_backdrop_color rgba(0, 0, 0, 0);
+@define-color sidebar_border_color rgba(0, 0, 0, 0);
+@define-color secondary_sidebar_bg_color rgba(0, 0, 0, 0);
+@define-color overview_bg_color rgba(0, 0, 0, 0);
+@define-color thumbnail_bg_color rgba(0, 0, 0, 0);
+@define-color theme_unfocused_bg_color rgba(0, 0, 0, 0);
+@define-color theme_unfocused_base_color rgba(0, 0, 0, 0);
+
+/* Transparent GTK3 surfaces so compositor blur shows through */
+window,
+window:backdrop,
+.background,
+.background:backdrop,
+decoration,
+.ssd,
+headerbar,
+headerbar:backdrop,
+.titlebar,
+.titlebar:not(headerbar),
+.titlebar:backdrop:not(headerbar),
+.top-bar,
+.sidebar,
+.sidebar:backdrop,
+.navigation-sidebar,
+placessidebar,
+stacksidebar,
+assistant .sidebar,
+assistant .sidebar:backdrop,
+.action-bar,
+.inline-toolbar,
+.inline-toolbar:backdrop,
+.toolbar,
+toolbar,
+searchbar > revealer > box,
+searchbar > revealer > box:backdrop,
+.location-bar,
+.location-bar:backdrop,
+menubar,
+menubar > menuitem,
+.view,
+.view:backdrop,
+.view:disabled,
+.view text,
+.view text:backdrop,
+.view text:disabled,
+.content-view,
+iconview,
+iconview:backdrop,
+iconview:disabled,
+textview,
+textview text,
+textview text:backdrop,
+textview text:disabled,
+textview border,
+notebook,
+notebook > header,
+notebook > stack,
+notebook > stack:not(:only-child),
+paned,
+paned > separator,
+paned > separator.wide,
+paned > separator.wide:backdrop,
+scrolledwindow,
+scrolledwindow junction,
+scrolledwindow junction:backdrop,
+viewport,
+list,
+row,
+treeview,
+treeview.view,
+treeview.view:backdrop,
+frame,
+frame > border,
+menuitem,
+flowbox,
+flowbox > flowboxchild:not(:selected):not(:hover):not(:active) {
+  background-color: rgba(0, 0, 0, 0);
+  background-image: none;
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+/* Transparent icon & icon-button backgrounds while keeping icons opaque */
+image,
+.icon,
+icon {
+  background-color: rgba(0, 0, 0, 0);
+  background-image: none;
+  box-shadow: none;
+}
+
+image:not(:disabled),
+.icon:not(:disabled),
+icon:not(:disabled) {
+  opacity: 1;
+}
+
+button:not(.suggested-action):not(.destructive-action),
+togglebutton:not(.suggested-action):not(.destructive-action),
+menubutton:not(.suggested-action):not(.destructive-action) > button,
+combobox:not(.suggested-action):not(.destructive-action) > button,
+.linked > button:not(.suggested-action):not(.destructive-action) {
+  background-color: rgba(0, 0, 0, 0);
+  background-image: none;
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+button:not(.suggested-action):not(.destructive-action):hover,
+togglebutton:not(.suggested-action):not(.destructive-action):hover,
+menubutton:not(.suggested-action):not(.destructive-action) > button:hover,
+combobox:not(.suggested-action):not(.destructive-action) > button:hover,
+.linked > button:not(.suggested-action):not(.destructive-action):hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+button:not(.suggested-action):not(.destructive-action):active,
+button:not(.suggested-action):not(.destructive-action):checked,
+togglebutton:not(.suggested-action):not(.destructive-action):active,
+togglebutton:not(.suggested-action):not(.destructive-action):checked,
+menubutton:not(.suggested-action):not(.destructive-action) > button:active,
+menubutton:not(.suggested-action):not(.destructive-action) > button:checked,
+combobox:not(.suggested-action):not(.destructive-action) > button:active,
+combobox:not(.suggested-action):not(.destructive-action) > button:checked,
+.linked > button:not(.suggested-action):not(.destructive-action):active,
+.linked > button:not(.suggested-action):not(.destructive-action):checked {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* Hide CSD titlebuttons (Niri uses prefer-no-csd) */
+windowcontrols button.minimize,
+windowcontrols button.maximize,
+windowcontrols button.close,
+.titlebar button.titlebutton {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  opacity: 0;
+}
+
+/* Remove vertical sidebar separator line */
+paned > separator,
+separator.sidebar,
+.sidebar-pane,
+navigation-split-view > separator,
+overlay-split-view > separator {
+  background-color: transparent;
+  background-image: none;
+  border: none;
+  box-shadow: none;
+  min-width: 0;
+}
+
+/* Frosted dark tint for popovers, menus, tooltips, and dialogs */
+popover.background,
+popover.background:backdrop,
+popover > contents,
+popover.background > contents,
+menu,
+.context-menu,
+tooltip,
+tooltip.background,
+dialog > contents,
+messagedialog > contents,
+window.dialog {
+  background-color: rgba(15, 15, 18, 0.86);
+  background-image: none;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  color: #F8F8FF;
+}

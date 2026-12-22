@@ -1,0 +1,22 @@
+QMainWindow,
+QDialog,
+QWidget#centralWidget,
+QAbstractItemView,
+QListView,
+QTreeView,
+QTableView,
+QTextEdit,
+QPlainTextEdit,
+QScrollArea,
+QMenuBar,
+QToolBar,
+QStatusBar,
+QDockWidget,
+QTabWidget::pane {
+    background-color: transparent;
+}
+
+QMenu,
+QToolTip {
+    background-color: rgba(17, 19, 20, 220);
+}

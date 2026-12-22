@@ -1,0 +1,252 @@
+@import 'colors.css';
+@import url("noctalia.css");
+
+/* Override Noctalia opaque colors and libadwaita CSS variables with transparent */
+@define-color window_bg_color rgba(0, 0, 0, 0);
+@define-color view_bg_color rgba(0, 0, 0, 0);
+@define-color headerbar_bg_color rgba(0, 0, 0, 0);
+@define-color headerbar_backdrop_color rgba(0, 0, 0, 0);
+@define-color sidebar_bg_color rgba(0, 0, 0, 0);
+@define-color sidebar_backdrop_color rgba(0, 0, 0, 0);
+@define-color sidebar_border_color rgba(0, 0, 0, 0);
+@define-color secondary_sidebar_bg_color rgba(0, 0, 0, 0);
+@define-color secondary_sidebar_backdrop_color rgba(0, 0, 0, 0);
+@define-color secondary_sidebar_border_color rgba(0, 0, 0, 0);
+@define-color overview_bg_color rgba(0, 0, 0, 0);
+@define-color thumbnail_bg_color rgba(0, 0, 0, 0);
+@define-color theme_unfocused_bg_color rgba(0, 0, 0, 0);
+@define-color theme_unfocused_base_color rgba(0, 0, 0, 0);
+
+:root {
+  --window-bg-color: rgba(0, 0, 0, 0);
+  --view-bg-color: rgba(0, 0, 0, 0);
+  --headerbar-bg-color: rgba(0, 0, 0, 0);
+  --headerbar-backdrop-color: rgba(0, 0, 0, 0);
+  --headerbar-shade-color: rgba(0, 0, 0, 0);
+  --headerbar-darker-shade-color: rgba(0, 0, 0, 0);
+  --headerbar-border-color: rgba(0, 0, 0, 0);
+  --shade-color: rgba(0, 0, 0, 0);
+  --card-shade-color: rgba(0, 0, 0, 0);
+  --border-color: rgba(0, 0, 0, 0);
+  --sidebar-bg-color: rgba(0, 0, 0, 0);
+  --sidebar-backdrop-color: rgba(0, 0, 0, 0);
+  --sidebar-border-color: rgba(0, 0, 0, 0);
+  --sidebar-shade-color: rgba(0, 0, 0, 0);
+  --secondary-sidebar-bg-color: rgba(0, 0, 0, 0);
+  --secondary-sidebar-backdrop-color: rgba(0, 0, 0, 0);
+  --secondary-sidebar-border-color: rgba(0, 0, 0, 0);
+  --secondary-sidebar-shade-color: rgba(0, 0, 0, 0);
+  --overview-bg-color: rgba(0, 0, 0, 0);
+  --thumbnail-bg-color: rgba(0, 0, 0, 0);
+  --card-bg-color: rgba(255, 255, 255, 0.05);
+  --dialog-bg-color: rgba(15, 15, 18, 0.86);
+  --popover-bg-color: rgba(15, 15, 18, 0.86);
+}
+
+/* Transparent GTK4 & libadwaita surfaces so compositor blur shows through */
+window,
+window.csd,
+window.background,
+window.background:backdrop,
+.background,
+.background:backdrop,
+headerbar,
+headerbar:backdrop,
+.titlebar,
+.top-bar,
+.bottom-bar,
+toolbarview,
+toolbarview > .top-bar.raised,
+toolbarview > .bottom-bar.raised,
+navigation-split-view,
+overlay-split-view,
+navigation-view,
+navigation-view-page,
+tabview,
+taboverview,
+taboverview > .overview,
+stack,
+flap,
+.sidebar,
+.sidebar-pane,
+.sidebar-pane:backdrop,
+.content-pane,
+.content-pane:backdrop,
+.overlay-pane,
+:not(.isolated) > .content-pane :not(.isolated) > .sidebar-pane,
+:not(.isolated) > .sidebar-pane :not(.isolated) > .content-pane,
+.navigation-sidebar,
+.navigation-sidebar.view,
+.navigation-sidebar.background,
+.navigation-sidebar.background:disabled,
+.action-bar,
+actionbar > revealer > box,
+searchbar > revealer > box,
+tabbar .box,
+.inline-toolbar,
+.toolbar,
+.view,
+.view:backdrop,
+.view:disabled,
+.content-view,
+iconview:not(:selected),
+textview,
+textview > text,
+textview > text:disabled,
+textview > border,
+notebook,
+notebook > stack:not(:only-child),
+placessidebar,
+filechooser placessidebar,
+filechooser placesview > actionbar > revealer > box,
+placesview,
+placesview list,
+stacksidebar,
+scrolledwindow,
+viewport,
+list,
+listview,
+row,
+columnview,
+gridview,
+.nautilus-grid-view,
+.nautilus-grid-view gridview,
+.nautilus-list-view,
+.nautilus-network-view,
+gridview > child:not(:selected):not(:hover):not(:active),
+flowbox,
+flowbox > flowboxchild:not(:selected):not(:hover):not(:active),
+.nautilus-view-cell:not(:selected):not(:hover),
+treeview,
+treeview.view:not(:selected),
+clamp,
+.floating-bar,
+.floating-bar:backdrop {
+  background-color: rgba(0, 0, 0, 0);
+  background-image: none;
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+/* Transparent icon, thumbnail, and icon-button backgrounds while keeping icons opaque */
+image,
+.icon,
+icon,
+picture,
+.nautilus-image,
+.nautilus-image.file-thumbnail,
+.nautilus-network-view image.network-icon,
+.image-frame,
+.cutout,
+avatar.image,
+tabthumbnail button > image {
+  background-color: rgba(0, 0, 0, 0);
+  background-image: none;
+  box-shadow: none;
+}
+
+image:not(:disabled),
+.icon:not(:disabled),
+icon:not(:disabled),
+picture:not(:disabled),
+.nautilus-image:not(:disabled) {
+  opacity: 1;
+}
+
+button:not(.suggested-action):not(.destructive-action):not(.opaque),
+togglebutton:not(.suggested-action):not(.destructive-action):not(.opaque),
+menubutton:not(.suggested-action):not(.destructive-action):not(.opaque) > button,
+splitbutton:not(.suggested-action):not(.destructive-action):not(.opaque),
+splitbutton:not(.suggested-action):not(.destructive-action):not(.opaque) > button,
+splitbutton:not(.suggested-action):not(.destructive-action):not(.opaque) > menubutton > button,
+dropdown:not(.suggested-action):not(.destructive-action):not(.opaque) > button,
+combobox:not(.suggested-action):not(.destructive-action):not(.opaque) > button,
+.linked > button:not(.suggested-action):not(.destructive-action):not(.opaque),
+.nautilus-pathbar,
+.nautilus-path-button {
+  background-color: rgba(0, 0, 0, 0);
+  background-image: none;
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+button:not(.suggested-action):not(.destructive-action):not(.opaque):hover,
+togglebutton:not(.suggested-action):not(.destructive-action):not(.opaque):hover,
+menubutton:not(.suggested-action):not(.destructive-action):not(.opaque) > button:hover,
+splitbutton:not(.suggested-action):not(.destructive-action):not(.opaque) > button:hover,
+splitbutton:not(.suggested-action):not(.destructive-action):not(.opaque) > menubutton > button:hover,
+dropdown:not(.suggested-action):not(.destructive-action):not(.opaque) > button:hover,
+combobox:not(.suggested-action):not(.destructive-action):not(.opaque) > button:hover,
+.linked > button:not(.suggested-action):not(.destructive-action):not(.opaque):hover,
+.nautilus-path-button:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+button:not(.suggested-action):not(.destructive-action):not(.opaque):active,
+button:not(.suggested-action):not(.destructive-action):not(.opaque):checked,
+togglebutton:not(.suggested-action):not(.destructive-action):not(.opaque):active,
+togglebutton:not(.suggested-action):not(.destructive-action):not(.opaque):checked,
+menubutton:not(.suggested-action):not(.destructive-action):not(.opaque) > button:active,
+menubutton:not(.suggested-action):not(.destructive-action):not(.opaque) > button:checked,
+splitbutton:not(.suggested-action):not(.destructive-action):not(.opaque) > button:active,
+splitbutton:not(.suggested-action):not(.destructive-action):not(.opaque) > button:checked,
+splitbutton:not(.suggested-action):not(.destructive-action):not(.opaque) > menubutton > button:active,
+splitbutton:not(.suggested-action):not(.destructive-action):not(.opaque) > menubutton > button:checked,
+dropdown:not(.suggested-action):not(.destructive-action):not(.opaque) > button:active,
+dropdown:not(.suggested-action):not(.destructive-action):not(.opaque) > button:checked,
+combobox:not(.suggested-action):not(.destructive-action):not(.opaque) > button:active,
+combobox:not(.suggested-action):not(.destructive-action):not(.opaque) > button:checked,
+.linked > button:not(.suggested-action):not(.destructive-action):not(.opaque):active,
+.linked > button:not(.suggested-action):not(.destructive-action):not(.opaque):checked {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* Hide CSD titlebuttons (Niri uses prefer-no-csd) */
+windowcontrols button.minimize,
+windowcontrols button.maximize,
+windowcontrols button.close,
+.titlebar button.titlebutton {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  opacity: 0;
+}
+
+/* Remove vertical sidebar separator line */
+paned > separator,
+separator.sidebar,
+.sidebar-pane,
+navigation-split-view > separator,
+overlay-split-view > separator {
+  background-color: transparent;
+  background-image: none;
+  border: none;
+  box-shadow: none;
+  min-width: 0;
+}
+
+/* Frosted dark tint for popovers, menus, tooltips, and dialogs */
+popover > contents,
+popover.background > contents,
+popover > arrow,
+menu,
+.context-menu,
+tooltip,
+tooltip.background,
+dialog > contents,
+messagedialog > contents,
+dialog-host > dialog.background sheet,
+window.dialog,
+window.dialog.message,
+window.messagedialog,
+dialog-host > dialog.alert sheet,
+window.dialog-window.alert {
+  background-color: rgba(15, 15, 18, 0.86);
+  background-image: none;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  color: #F8F8FF;
+}

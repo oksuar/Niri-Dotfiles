@@ -1,0 +1,15 @@
+[Unit]
+Description=Watch and sync Noctalia wallpaper to SDDM win11 theme
+After=graphical-session-pre.target
+PartOf=graphical-session.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+ExecStart=/home/arnav/.local/bin/sync-noctalia-sddm-watch.py
+ExecStop=/home/arnav/.local/bin/sync-noctalia-sddm.sh --force
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=default.target graphical-session.target
