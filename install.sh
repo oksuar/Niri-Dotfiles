@@ -121,6 +121,11 @@ if command -v systemctl >/dev/null 2>&1; then
     echo "  Enabled sync-noctalia-sddm.service"
 fi
 
+if [ -x "$HOME/install-win11-sddm.sh" ]; then
+    echo ""
+    echo "==> Applying Win11 SDDM lockscreen setup..."
+    "$HOME/install-win11-sddm.sh"
+fi
+
 echo ""
-echo "==> Done! All packages installed and configs restored."
-echo "    Optional: run '~/install-win11-sddm.sh' to apply your SDDM lockscreen setup."
+echo "==> Done! All packages installed, configs restored, and SDDM lockscreen applied."
